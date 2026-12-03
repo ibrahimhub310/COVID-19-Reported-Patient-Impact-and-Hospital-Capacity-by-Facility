@@ -23,7 +23,7 @@ To benchmark capabilities, calculation accuracy, and visualization workflows acr
 
 | Team Member(s) | Assigned Tools & Responsibilities |
 | :--- | :--- |
-| **Ibrahim Mahmoud, Ahmed Said & Khadija** | **Microsoft Excel & Power BI:** Power Query data cleaning, weighted KPI modeling, risk tier classification, and interactive executive dashboards. |
+| **Ibrahim Mahmoud, Ahmed Said & Khadija Ahmed & Mustafa Tuhami | **Microsoft Excel & Power BI:** Power Query data cleaning, weighted KPI modeling, risk tier classification, and interactive executive dashboards. |
 | **Shaymaa Abu Zzied** | **SQL, Python & Tableau:** Relational querying, statistical analysis, custom resilience modeling, time-series forecasting, and Tableau visual storytelling. |
 | **Mustafa Tuhami** | **Project Integration, Documentation & Analytics Support:** Cross-tool validation, methodology documentation, and final presentation deliverables. |
 
